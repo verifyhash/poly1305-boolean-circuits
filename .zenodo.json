@@ -1,0 +1,23 @@
+{
+  "title": "Poly1305 (RFC 8439, p=2^130-5) Boolean Circuits: 16,221-AND Clamped Modular Multiplier and AD=27 Shared-Prefix Wallace Architecture",
+  "upload_type": "software",
+  "description": "<p>Eight verified straight-line Boolean circuits strictly over {AND, XOR, XNOR} (zero NOT gates, zero dead gates) implementing RFC 8439 Poly1305 modulo 2^130-5: clamped modular multiplication (56,179g / 16,221A via deferred-bitheap Karatsuba; AD=27 / GD=72 via End-Around-5 Wallace + Shared-126-Bit Sklansky reduction), full 16-byte Horner block step (57,394g / 16,480A down to AD=33), and complete 1-block RFC 8439 MAC (56,934g down to AD=33).</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Poly1305",
+    "RFC 8439",
+    "ChaCha20-Poly1305",
+    "Boolean circuit",
+    "multiplicative complexity",
+    "AND-depth",
+    "MPC",
+    "FHE",
+    "TLS 1.3"
+  ],
+  "version": "1.0.0"
+}

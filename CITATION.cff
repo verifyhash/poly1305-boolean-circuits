@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these Poly1305 Boolean circuits, please cite this release."
+title: "Poly1305 (RFC 8439, p=2^130-5) Boolean Circuits: 16,221-AND Clamped Modular Multiplier and AD=27 Shared-Prefix Wallace Architecture"
+version: "1.0.0"
+date-released: "2026-12-11"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/poly1305-boolean-circuits"
